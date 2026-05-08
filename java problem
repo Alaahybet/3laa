@@ -1,0 +1,22 @@
+public class Univercity{
+    
+   
+
+   public static void main(String[] args)  {
+ 
+      
+        Scanner scanner = new Scanner(System.in);
+        int  linecount = 1 ;
+         
+         while (scanner.hasNext()){
+            String line = scanner.nextLine();
+            System.out.println(linecount + " " +line);
+            linecount++;
+         }
+         scanner.close();
+        
+    }
+}
+    
+   
+
